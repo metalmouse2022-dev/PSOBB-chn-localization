@@ -2,6 +2,8 @@
 
 [简体中文](README.md) | **English**
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 <img width="640" height="480" alt="PSOBB screenshot" src="https://github.com/user-attachments/assets/bb53cd85-487b-48e8-9518-a026b01f25fa" />
 
 Organizes **Python utilities, launcher source, a 4:3 compatibility display patch, and troubleshooting notes** from a single-player *Phantasy Star Online Blue Burst* Chinese localization project, for maintainers and developers to reference, reproduce, and build upon.
@@ -58,4 +60,4 @@ Back up your files and close any running game instance before using the launcher
 - Publishes tools and engineering notes—not a playable game package or complete story QA sign-off.
 - Display compatibility keeps 4:3 aspect ratio using windowed borderless / compatible fullscreen; the native patch targets only the documented client build.
 - Publishing verification covered only smoke checks and static scans; native DLLs were not rebuilt and no live API calls or gameplay tests were run during release prep.
-- No unified open-source license is assigned to original files; third-party code remains governed by its respective licenses.
+- Original tooling source code and technical documentation in this repository are licensed under [MITNC-1.1 (MIT + No Capture License)](LICENSE) (from [the-shop/mitnc](https://github.com/the-shop/mitnc)). Third-party code (such as `native/LICENSE.md`) and original game copyrights remain governed by their respective licenses and are not relicensed by this repository.

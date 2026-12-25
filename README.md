@@ -2,6 +2,8 @@
 
 **简体中文** | [English](README.en.md)
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 <img width="640" height="480" alt="86b02537-ff5b-41e0-9f2a-93e83effe802" src="https://github.com/user-attachments/assets/bb53cd85-487b-48e8-9518-a026b01f25fa" />
 
 这里整理 PSOBB 单机汉化工程中的 **Python 工具、启动器源码、4:3 显示兼容补丁和中文排错经验**，供汉化作者与开发者参考、复现和继续维护。
@@ -53,4 +55,4 @@ python tools/launcher.py
 - 目前显示方案保留 4:3；无边框和兼容全屏使用窗口呈现。原生补丁只针对文档注明的客户端版本。
 - 本次只做小样抽查和发布检查，未重新编译原生 DLL、未调用翻译服务、未进行游戏内验证。原始工程和存档保持原位。
 - API 脚本作为可选源码保留。使用前自行确认模型、配额和费用；本次没有发送游戏文本。也可以手工翻译或使用批次工具整理人工结果。
-- 自有工程文件尚未指定统一开源许可证；公开可读不代表授予任意再分发权。第三方代码按各自声明处理。
+- 本仓库原创工具源码与技术文档采用 [MITNC-1.1（MIT + No Capture License）](LICENSE)（源自 [the-shop/mitnc](https://github.com/the-shop/mitnc)）；`native/LICENSE.md` 等第三方代码及原游戏版权各自沿用其原有许可声明，不受本仓库 `LICENSE` 重新授权。
