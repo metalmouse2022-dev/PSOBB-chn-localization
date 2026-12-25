@@ -1,5 +1,7 @@
 # 环境与最小复现
 
+**简体中文** | [English](quickstart.en.md)
+
 ## 环境与输入
 
 本次工具整理环境为 Windows、Python 3.12。启动器使用 `winreg`、`ctypes` 和 `tkinter`，不适用于直接在 Linux 启动。QST/PRS/unitxt 核心工具使用标准库。

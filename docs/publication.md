@@ -1,5 +1,7 @@
 # 技术发布记录 · 2026-11-07
 
+**简体中文** | [English](publication.en.md)
+
 ## 范围与整理方式
 
 拟发布到 `metalmouse2022-dev/PSOBB-chn-localization`，公开仓库，分支 `main`。主页标题、简介和主要说明使用中文。
