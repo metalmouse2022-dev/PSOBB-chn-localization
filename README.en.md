@@ -3,12 +3,19 @@
 [简体中文](README.md) | **English**
 
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+[![Platform: PC](https://img.shields.io/badge/Platform-PC%20(PSOBB)-38BDF8.svg)](#)
+[![Patch: 4:3 Compat](https://img.shields.io/badge/Patch-4%3A3%20Display%20Compat-A855F7.svg)](#)
+[![Game Assets: None](https://img.shields.io/badge/Game%20Assets-Zero%20Included-0F766E.svg)](#)
 
 <img width="640" height="480" alt="PSOBB screenshot" src="https://github.com/user-attachments/assets/bb53cd85-487b-48e8-9518-a026b01f25fa" />
 
 Organizes **Python utilities, launcher source, a 4:3 compatibility display patch, and troubleshooting notes** from a single-player *Phantasy Star Online Blue Burst* Chinese localization project, for maintainers and developers to reference, reproduce, and build upon.
 
 This repository contains **no** game client, server binaries, assets, bundled packs, saves, account configs, or full extracted scripts. Supply matching, legally obtained inputs in a separate working folder before running game-related features.
+
+## Architecture & Technical Overview
+
+![PSOBB-chn-localization architecture and technical overview](docs/architecture-overview.en.svg)
 
 ## What's Inside
 

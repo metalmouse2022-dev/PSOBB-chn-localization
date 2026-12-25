@@ -3,12 +3,19 @@
 **简体中文** | [English](README.en.md)
 
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+[![Platform: PC](https://img.shields.io/badge/Platform-PC%20(PSOBB)-38BDF8.svg)](#)
+[![Patch: 4:3 Compat](https://img.shields.io/badge/Patch-4%3A3%20Display%20Compat-A855F7.svg)](#)
+[![Game Assets: None](https://img.shields.io/badge/Game%20Assets-Zero%20Included-0F766E.svg)](#)
 
 <img width="640" height="480" alt="86b02537-ff5b-41e0-9f2a-93e83effe802" src="https://github.com/user-attachments/assets/bb53cd85-487b-48e8-9518-a026b01f25fa" />
 
 这里整理 PSOBB 单机汉化工程中的 **Python 工具、启动器源码、4:3 显示兼容补丁和中文排错经验**，供汉化作者与开发者参考、复现和继续维护。
 
 仓库不包含游戏客户端、服务端程序、游戏资源、整合包、存档、账号配置或完整提取文本。运行游戏相关功能前，请自行合法准备匹配版本的输入，并先复制到独立工作目录。
+
+## 架构与技术总览
+
+![PSOBB-chn-localization 架构与技术总览](docs/architecture-overview.svg)
 
 ## 有什么
 
